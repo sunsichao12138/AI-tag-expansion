@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Tag 标签方案"
+  short_description: "从聚类网页、热搜数据和需求文档生成AI标签体系方案"
+  default_prompt: "Use $aitag-label-plan to generate a tag taxonomy proposal from this clustering result page and related requirement materials."
